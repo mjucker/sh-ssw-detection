@@ -19,9 +19,9 @@ def detect_ssw_u_anom(
     season_month_max: int = 10,
     min_gap_days: int = 20,
     persist_days: int = 10,
-    level_hpa: float | None = None,
+    level_hpa: float = 10,
     data_source: str | None = None,
-    latitude: str | None = "-60",
+    latitude: float = -60,
 ) -> tuple[pd.DataFrame, pd.DatetimeIndex]:
 
 
